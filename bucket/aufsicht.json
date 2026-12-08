@@ -1,19 +1,18 @@
 {
-  "version": "0.1.4",
+  "version": "0.2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Fachryxyf/aufsicht-releases/releases/download/v0.1.4/aufsicht-v0.1.4-windows-x86_64.zip",
-      "hash": "a0f97b0e9b17e21fb24ae2690b3629800f893d5a76b1bf5c5faae984306aeb88"
+      "url": "https://github.com/Fachryxyf/aufsicht-releases/releases/download/v0.2.0/aufsicht-v0.2.0-windows-x86_64.zip",
+      "hash": "c508444e24e8be18a0f10b3ebbed5b9e5546f8fae47900f1fb1466e4d5b3df91"
     },
     "arm64": {
-      "url": "https://github.com/Fachryxyf/aufsicht-releases/releases/download/v0.1.4/aufsicht-v0.1.4-windows-aarch64.zip",
-      "hash": "291dd34f6e294c8e152e75d49f4708dbea2cfa038e7487cf467296dfb99fb825"
+      "url": "https://github.com/Fachryxyf/aufsicht-releases/releases/download/v0.2.0/aufsicht-v0.2.0-windows-aarch64.zip",
+      "hash": "0603d4dea3d0bba7046324681ae288818a1886790af94e0c2d6f6b05f554a825"
     }
   },
   "bin": [
     "aufsicht.exe",
-    "aufsichtd.exe",
-    "aufsicht-tui.exe"
+    "aufsichtd.exe"
   ],
   "checkver": {
     "url": "https://aufsicht.dev/latest",
@@ -38,11 +37,10 @@
     },
     "bin": [
       "aufsicht.exe",
-      "aufsichtd.exe",
-      "aufsicht-tui.exe"
+      "aufsichtd.exe"
     ]
   },
   "license": "Proprietary",
   "homepage": "https://aufsicht.dev",
-  "notes": "Aufsicht ships three executables: aufsicht (CLI), aufsichtd (API daemon on 127.0.0.1:7420) and aufsicht-tui (terminal UI). Embedding models are NOT bundled - mount or point them at a local models directory (see https://aufsicht.dev for details)."
+  "notes": "Aufsicht ships two executables: aufsicht (CLI) and aufsichtd (API daemon on 127.0.0.1:7420). Embedding models are NOT bundled - mount or point them at a local models directory."
 }
