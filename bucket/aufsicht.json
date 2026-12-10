@@ -3,11 +3,11 @@
   "architecture": {
     "64bit": {
       "url": "https://github.com/Fachryxyf/aufsicht-releases/releases/download/v0.3.0/aufsicht-v0.3.0-windows-x86_64.zip",
-      "hash": "451d702c49e4b95bb4f26b6257786ab510083920c9bf327b86da77bb17c3f1bc"
+      "hash": "8199b74d8b1112001b2a29c6c2402bdf1ec74c530073b02e8eee0cd153b71e92"
     },
     "arm64": {
       "url": "https://github.com/Fachryxyf/aufsicht-releases/releases/download/v0.3.0/aufsicht-v0.3.0-windows-aarch64.zip",
-      "hash": "dfa0422d9013f42b4f19d91bcf2e061b5a341833f004aa6c19f179de6a80bbc8"
+      "hash": "3d3790f64b912a2d6d4c7bec3215135bca10000c28e34f8adca0be2966f82aaa"
     }
   },
   "bin": [
