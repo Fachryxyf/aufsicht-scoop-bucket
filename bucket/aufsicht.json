@@ -1,13 +1,13 @@
 {
-  "version": "0.2.0",
+  "version": "0.3.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Fachryxyf/aufsicht-releases/releases/download/v0.2.0/aufsicht-v0.2.0-windows-x86_64.zip",
-      "hash": "c508444e24e8be18a0f10b3ebbed5b9e5546f8fae47900f1fb1466e4d5b3df91"
+      "url": "https://github.com/Fachryxyf/aufsicht-releases/releases/download/v0.3.0/aufsicht-v0.3.0-windows-x86_64.zip",
+      "hash": "451d702c49e4b95bb4f26b6257786ab510083920c9bf327b86da77bb17c3f1bc"
     },
     "arm64": {
-      "url": "https://github.com/Fachryxyf/aufsicht-releases/releases/download/v0.2.0/aufsicht-v0.2.0-windows-aarch64.zip",
-      "hash": "0603d4dea3d0bba7046324681ae288818a1886790af94e0c2d6f6b05f554a825"
+      "url": "https://github.com/Fachryxyf/aufsicht-releases/releases/download/v0.3.0/aufsicht-v0.3.0-windows-aarch64.zip",
+      "hash": "dfa0422d9013f42b4f19d91bcf2e061b5a341833f004aa6c19f179de6a80bbc8"
     }
   },
   "bin": [
